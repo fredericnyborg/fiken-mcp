@@ -71,7 +71,7 @@ def render(
         "<!doctype html><html lang=no><meta charset=utf-8>"
         "<meta name=viewport content='width=device-width,initial-scale=1'>"
         f"<title>{html.escape(head_title or f'{title} – Autoajour')}</title>{meta}{extra_head}"
-        "<link rel=icon href='/favicon.ico' sizes=any><link rel=icon type=image/png href='/icon.png'>"
+        "<link rel=icon href='/favicon.ico?v=4' sizes=any><link rel=icon type=image/png href='/icon.png?v=4'>"
         f"<style>{CSS}</style><body><main class=wrap{wrap_style}><div class=card>"
         f"{LOGO_SVG}"
         f"<h1>{html.escape(title)}</h1>{body_html}</div>"
