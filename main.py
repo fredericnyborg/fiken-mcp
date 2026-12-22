@@ -57,7 +57,7 @@ mcp = FastMCP(
     ),
     auth=FikenMCPOAuthProvider(),
     # Ikonet Claude o.l. viser for connectoren.
-    icons=[Icon(src=f"{config.public_url()}/icon.png", mimeType="image/png", sizes=["512x512"])],
+    icons=[Icon(src=f"{config.public_url()}/icon.png?v=4", mimeType="image/png", sizes=["512x512"])],
 )
 tools.register(mcp)
 mcp.add_middleware(admin.UsageMiddleware())
@@ -407,7 +407,7 @@ async def index(_: Request) -> Response:
         f"<meta property=og:description content=\"{html.escape(INDEX_DESCRIPTION)}\">"
         f"<meta property=og:url content=\"{html.escape(base)}/\">"
         "<meta property=og:type content=website><meta property=og:locale content=nb_NO>"
-        f"<meta property=og:image content=\"{html.escape(base)}/icon.png\">"
+        f"<meta property=og:image content=\"{html.escape(base)}/icon.png?v=4\">"
     )
     page = pages.render(
         "Fiken MCP",
